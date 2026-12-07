@@ -23,6 +23,13 @@ Each **year** moves through four steps:
 Keep your townsfolk home and your fund healthy. At the end you get a star
 rating for how well Cardinal Grove weathered the years.
 
+## Authors:
+
+Gabriela Calana Somoza
+Mia Lochhead
+Tinger Zhu
+Nathan Girmay
+
 ## Play online using this link
 
 ```
